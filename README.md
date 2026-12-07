@@ -19,17 +19,13 @@ I build software at the intersection of mathematical reasoning, applied AI and p
 
 | Project | Engineering focus |
 | :--- | :--- |
+| [Enterprise RAG Engine](https://github.com/Louay-Tasga/enterprise-rag-engine) | Local document ingestion, scoped retrieval, Ollama integration and cited answer streams. |
+| [Event Stream Lab](https://github.com/Louay-Tasga/event-stream-lab) | Dependency-free event processing, bounded queues and online statistics with synthetic data. |
 | [Neoflix](https://github.com/Louay-Tasga/neoflix-recommender) | Collaborative filtering, Python / FastAPI, and a React discovery interface. |
 | [Patient Digital Twin](https://github.com/Louay-Tasga/ai-patient-digital-twin) | An educational TypeScript simulator with scenario comparisons and interactive visualization. No clinical validation or trained AI model is claimed. |
 | [KAIROS](https://github.com/Louay-Tasga/Kairos) | A productivity product with SwiftUI application work. The public repository presents the product; application source remains private. |
 
-## In preparation
-
-**Enterprise RAG Engine** — Local document ingestion, scoped retrieval, Ollama integration and cited answer streams. Source publication is pending ownership review.
-
-**Event Stream Lab** — An independent study of event dispatch, bounded queues and online statistics using synthetic data. Prepared locally; not yet published.
-
-The links above point to existing repositories. Portfolio improvements prepared locally are not yet reflected in those repositories.
+Neoflix and Patient Digital Twin link to their existing public versions; their latest portfolio revisions remain under review.
 
 ## Technical foundation
 
