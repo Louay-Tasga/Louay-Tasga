@@ -1,53 +1,37 @@
+<div align="center">
+
 # Louay Tasga
 
-**Mathematics & Computer Science | Artificial Intelligence | Software Engineering**
+**Mathematics & Computer Science · Université de Montréal**  
+Montréal, Canada
 
-Based in Montréal, Canada.
+AI Engineering | Machine Learning | Software Engineering
 
----
+### Open to Summer 2027 Internships.
 
-I am a Mathematics and Computer Science student at the Université de Montréal, building intelligent systems at the intersection of artificial intelligence, applied mathematics and software engineering.
-
-My interests lie in developing practical AI solutions, exploring the mathematical foundations of machine learning, and transforming complex problems into reliable software.
-
-### Areas of Interest
-
-- Artificial Intelligence & Machine Learning
-- Large Language Models & RAG Systems
-- Local AI Inference & Optimization
-- Applied Mathematics & Statistics
-- Algorithms & Software Architecture
-
-### Selected Projects
-
-| Project | Description |
-|:---|:---|
-| [Neoflix](https://github.com/Louay-Tasga/neoflix-recommender) | Machine learning-based recommendation engine. |
-| [Patient Digital Twin](https://github.com/Louay-Tasga/ai-patient-digital-twin) | Exploring artificial intelligence in healthcare. |
-| [Kairos](https://github.com/Louay-Tasga/Kairos) | Building an intelligent deep work and productivity platform. |
-
-### Currently Building
-
-- Enterprise-grade document intelligence systems.
-- Private and local LLM infrastructure.
-- AI-powered software products.
-
-### Technical Stack
-
-**Languages:** Python, Java, Swift, SQL
-
-**Artificial Intelligence:** Machine Learning, LLMs, RAG, NLP
-
-**Engineering:** Git, REST APIs, FastAPI, Software Architecture
-
-**Foundations:** Probability, Statistics, Linear Algebra, Algorithms, Data Structures
-
-### Education
-
-**Université de Montréal**
-
-Mathematics and Computer Science
+</div>
 
 ---
 
-*Building at the intersection of mathematics, intelligence and engineering.*
+I build software at the intersection of mathematical reasoning, applied AI and product engineering. I enjoy turning an idea into a working system, then testing its assumptions, measuring its behavior and explaining its limits.
+
+## Selected projects
+
+| Project | Engineering focus |
+| :--- | :--- |
+| [Enterprise RAG Engine](https://github.com/Louay-Tasga/enterprise-rag-engine) | Local document ingestion, scoped retrieval, Ollama integration and cited answer streams. |
+| [Event Stream Lab](https://github.com/Louay-Tasga/event-stream-lab) | Dependency-free event processing, bounded queues and online statistics with synthetic data. |
+| [Neoflix](https://github.com/Louay-Tasga/neoflix-recommender) | Collaborative filtering, Python / FastAPI, and a React discovery interface. |
+| [Patient Digital Twin](https://github.com/Louay-Tasga/ai-patient-digital-twin) | An educational TypeScript simulator with scenario comparisons and interactive visualization. No clinical validation or trained AI model is claimed. |
+| [KAIROS](https://github.com/Louay-Tasga/Kairos) | A productivity product with SwiftUI application work. The public repository presents the product; application source remains private. |
+
+Neoflix and Patient Digital Twin link to their existing public versions; their latest portfolio revisions remain under review.
+
+## Technical foundation
+
+**Languages** · Python, TypeScript, JavaScript, Swift, SQL  
+**Systems & interfaces** · FastAPI, React, Next.js, SwiftUI  
+**Data & AI** · Pandas, scikit-learn, collaborative filtering, retrieval-augmented generation  
+**Mathematics** · Linear algebra, probability, statistics and optimization
+
+I am looking for a Summer 2027 role where I can contribute to applied AI, backend systems or software products, particularly in a small technical team. My approach is to make assumptions explicit, build reproducible checks and communicate what the evidence supports.
